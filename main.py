@@ -15,14 +15,24 @@ from flights import to_callsign, parse_state, find_flight, haversine_km, estimat
 
 # airline code -> callsign prefix
 AIRLINES = {"LH": "DLH", "UA": "UAL", "AA": "AAL", "DL": "DAL",
-            "EW": "EWG", "LX": "SWR", "OS": "AUA", "BA": "BAW"}
+            "EW": "EWG", "LX": "SWR", "OS": "AUA", "BA": "BAW",
+            "DE": "CFG", "FR": "RYR", "X3": "TUI", "4Y": "OCN",
+            "AF": "AFR", "KL": "KLM", "TK": "THY"}
 
 # our airports with position and time zone
 AIRPORTS = {
     "EDDF": {"name": "Frankfurt", "lat": 50.0379, "lon": 8.5622, "tz": "Europe/Berlin"},
+    "EDFH": {"name": "Frankfurt-Hahn", "lat": 49.9487, "lon": 7.2639, "tz": "Europe/Berlin"},
     "EDDK": {"name": "Cologne/Bonn", "lat": 50.8659, "lon": 7.1427, "tz": "Europe/Berlin"},
     "EDDL": {"name": "Düsseldorf", "lat": 51.2895, "lon": 6.7668, "tz": "Europe/Berlin"},
     "EDDM": {"name": "Munich", "lat": 48.3538, "lon": 11.7861, "tz": "Europe/Berlin"},
+    "EDDH": {"name": "Hamburg", "lat": 53.6304, "lon": 9.9882, "tz": "Europe/Berlin"},
+    "EDDB": {"name": "Berlin", "lat": 52.3667, "lon": 13.5033, "tz": "Europe/Berlin"},
+    "EDDS": {"name": "Stuttgart", "lat": 48.6899, "lon": 9.2220, "tz": "Europe/Berlin"},
+    "EGLL": {"name": "London Heathrow", "lat": 51.4700, "lon": -0.4543, "tz": "Europe/London"},
+    "LEPA": {"name": "Palma de Mallorca", "lat": 39.5517, "lon": 2.7388, "tz": "Europe/Madrid"},
+    "KJFK": {"name": "New York JFK", "lat": 40.6413, "lon": -73.7781, "tz": "America/New_York"},
+    "KLAX": {"name": "Los Angeles", "lat": 33.9416, "lon": -118.4085, "tz": "America/Los_Angeles"},
     "KSTL": {"name": "St. Louis", "lat": 38.7487, "lon": -90.3700, "tz": "America/Chicago"},
     "KORD": {"name": "Chicago", "lat": 41.9742, "lon": -87.9073, "tz": "America/Chicago"},
 }
