@@ -73,4 +73,4 @@ A sample output file from our test runs is in `sample_output/leave_log.csv`.
 
 ## AI use
 
-Claude was used for English wording in the design document. Codex assisted with the final code changes, testing, README and final report. Each team member remains responsible for understanding their own work.
+We used Claude (Anthropic) only to help with English spelling and phrasing. The structure and content are entirely our own work. Codex was used to help to create this README.
